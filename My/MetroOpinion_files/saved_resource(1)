@@ -1,0 +1,43 @@
+
+var ftGUID_9344894="6683CB052B0D38";
+var ftConfID_9344894="0";
+var ftParams_9344894="ftx=&fty=&ftadz=&ftscw=&ft_custom=&ftOBA=1&ft_agentEnv=0&ft_referrer=https%3A%2F%2Fwww.metroopinion.com%2F&gdpr=&gdpr_consent=&us_privacy=${US_PRIVACY}&bundle_id=&ft_partnerimpid=ABAjH0gCSqdSo360Fj8t9hE-DGgS&pub_id=1&site_url=https://www.metroopinion.com/&sup_platform=1&cachebuster=968490.3983585743";
+var ftKeyword_9344894="";
+var ftCustom_9344894="";
+var ftSection_9344894="";
+var ftSegment_9344894="";
+var ftSegmentList_9344894=[];
+var ftRuleMatch_9344894="0";
+var ftTimestamp_9344894="1776764692";
+var ftGeoC2_9344894="ng";
+var ftGeoState_9344894="ab";
+var ftGeoCity_9344894="umuahia";
+var ftISP_9344894="mtn nigeria";
+var ftSpeed_9344894="mobile";
+var ftConnType_9344894="mobile";
+var ftDMA_9344894="-1";
+var ftLong_9344894="7.5";
+var ftLat_9344894="5.53";
+var ftPostal_9344894="440231";
+var ftTimeZone_9344894="+100";
+var ftMobileCarrier_9344894="mtn";
+var ftImp9344894 = {};
+ftImp9344894.privacy = "x";
+ftImp9344894.guidAge = "2";
+ftImp9344894.impID = "7FC11A17-B5DC-CA9D-B6D5-9A937310C5F0";
+ftImp9344894.duid = "FT:6683CB052B0D38";
+
+ftImp9344894.ft_tpplid = "";
+ftImp9344894.ft_c = {};
+ftImp9344894.gdpr = "";
+ftImp9344894.gdpr_consent = "";
+ftImp9344894.gdpr_pd = "";
+ftImp9344894.oob_consent = "";
+ftImp9344894.gdprStoredConsent = "";
+ftImp9344894.us_privacy = "!!US_PRIVACY!";
+ftImp9344894.gpc = "";
+
+var ftCreativeId_9344894 = "4970806";
+document.write('<scr'+'ipt src="https://ajs-assets.ftstatic.com/ftUtils.js" id="ftscript_m9344894" name="ftscript_m9344894"></scr'+'ipt>');window.fTChecker=window.fTChecker||function(id){if(!id)return false;id=""+id;if(window.hasOwnProperty("ftUtils")){window["ft"+id]=Object.assign({},window.ftUtils.common);window["ft"+id].getBannerConfig(id)}else(function(id){window.setTimeout(function(){window.fTChecker(id)},50)})(id)};window.fTChecker("9344894");
+
+

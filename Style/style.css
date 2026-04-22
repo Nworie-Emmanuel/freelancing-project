@@ -1,0 +1,158 @@
+
+ body{
+    /* background-image:url(../My/image\ bg.webp);
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position: center;
+    height: 100%;
+    background-attachment: fixed;   */
+    border-color: white;
+ }
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+
+.navbar {
+    display: flex;
+    justify-content:space-evenly;
+    background-color:black;
+    color: white;
+    align-items: center;
+    height: 4vw;
+    
+    
+}
+.center-nav ul{
+    display: flex;
+    text-decoration:none ;
+    list-style-type: none;
+    width: 50vw;
+    gap: 40px;
+    /* justify-content: space-around; */
+}
+.navbar a:hover{
+    /* background-color: black; */
+     background-color: rgb(77, 76, 76); 
+}
+.navbar a{
+    text-decoration: none;
+    color: white;
+}
+.right-nav{
+    text-decoration: none;
+    list-style-type: none;
+    margin: 13px;
+}
+.left-nav img{
+    border-radius: 700px;
+}
+
+ .top{
+    text-align: 100%;
+    color: white;
+    position: relative;
+    top: 10px;
+    font-size: 70px;
+    
+ }
+ .jos{
+    background-color: rgb(42, 185, 42);
+    height: 350px;
+ }
+ .me{
+    font-size:80px;
+    color:black;
+    text-align: center;
+ }
+ .to{
+    position: relative;
+     height: 50px; 
+    /* width: 40px; */
+    text-align: center;
+    color:blue ;
+     font-size: 50px;
+ }
+ .how{
+    position: relative; 
+    top: 50px;
+    left: 600px;
+    background-color: yellow;
+     border-radius:80px; 
+    border-color: yellow;
+    display: flex;
+    justify-content: center;
+    
+ 
+ }
+
+.hs-con {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5rem;
+    margin: 2rem 0;
+    color: black;
+}
+
+.hs-con i {
+    color: green;
+    font-size:70px;
+}
+.you{
+    text-align: center;
+     background-color: green; 
+    height: 80px;
+}
+.jess{
+    color: white;
+}
+.bet{
+    position: relative;
+    bottom: 70%;
+    border: 100px;
+}
+.bet.at{
+    margin-top:10px;
+}
+.hs-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+.jos{
+    text-align: center;
+}
+.how button{
+
+    
+}
+/* .fav{ 
+     position: relative; 
+     top: 20px; 
+     text-align: center; 
+}
+
+ .vic{ 
+     margin-left: 45%; 
+     position: relative; 
+     top: 100px; 
+     font-size:70px ; 
+     color:green ; 
+}
+ .bet{ 
+     margin-left: 46%; 
+     position: relative; 
+     top: 110px; 
+}
+.you{
+    position: relative; 
+     top:200px; 
+    font-size:70px ;
+    color: green;
+    justify-content: center;
+} */
